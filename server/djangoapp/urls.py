@@ -16,7 +16,7 @@ urlpatterns = [
     path(route='reviews/dealer/<int:dealer_id>', view=views.get_dealer_reviews, name='dealer_reviews'),
     path(route='add_review', view=views.add_review, name='add_review'),
     path(route='login', view=views.login_user, name='login'),
-    path(route='get_cars', view=views.get_cars, name ='getcars'),
+    path(route='get_cars', view=views.get_cars, name='getcars'),
     path(route='logout', view=views.logout_request, name='logout'),
 
     # path for dealer reviews view
